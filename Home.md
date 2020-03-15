@@ -18,5 +18,5 @@ Trigger -  21
 Tests - 5  
 40 minutes  
 
-Presentation - 8 
+Presentation - 8  
 1 hour
